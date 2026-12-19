@@ -47,13 +47,13 @@
           <h2>About</h2>
           <p>I am a PhD student in Economics at Université de Sherbrooke. My research interests lie at the intersection of development economics, applied econometrics, labor economics, public policy, macroeconomics, and development finance.</p>
           <p>Before joining Université de Sherbrooke, I earned a Master's degree in Public Policy and Development from the Paris School of Economics and an engineering degree in Statistics and Economics from ENSEA Abidjan.</p>
-          <p>I also serve as a Research Assistant to Dr. Gomez Agou, contributing to research on sovereign debt sustainability, post-HIPC debt dynamics, youth employment, structural transformation, and quantitative methods for development policy.</p>
-          <p>My broader research agenda seeks to understand how public policy, institutions, human capital, and structural transformation can support inclusive and sustainable development, particularly in Sub-Saharan Africa.</p>
+          <p>I also serve as a Research Assistant to Dr. Gomez Agou in 2026, contributing to his research on sovereign debt sustainability, post-HIPC debt dynamics, youth employment, structural transformation, and quantitative methods for development policy.</p>
+          <p>My broader research agenda seeks to understand how public policy, institutions, human capital, and structural transformation can support inclusive and sustainable development.</p>
         </section>
 
         <section>
           <h2>Research Interests</h2>
-          <p>Development economics, applied econometrics, labor economics, public policy, macroeconomics, development finance, climate economics, impact evaluation, structural transformation.</p>
+          <p> Applied econometrics, macroeconomics, International Development economics,  climate economics, structural transformation.</p>
         </section>
 
         <section>
@@ -63,12 +63,6 @@
             <h3>Growth, Structural Transformation, and Quality Employment</h3>
             <p class="meta">Working paper · 2026</p>
             <p>Examines the conditions under which economic growth generates productive and high-quality employment in Sub-Saharan Africa.</p>
-          </div>
-
-          <div class="research-item">
-            <h3>Sovereign Debt Sustainability in Post-HIPC Countries</h3>
-            <p class="meta">Working paper · with Dr. Gomez Agou · 2025–2026</p>
-            <p>Studies why debt vulnerabilities can re-emerge after debt relief, examining growth, demographics, fiscal capacity, and debt-service pressures.</p>
           </div>
 
           <div class="research-item">
@@ -83,17 +77,21 @@
         <section>
           <h2>News</h2>
           <ul class="news-list">
-            <li><span class="date">2026</span><span>Beginning of the PhD in Economics at Université de Sherbrooke.</span></li>
-            <li><span class="date">2026</span><span>Research project on structural transformation and quality employment in Sub-Saharan Africa.</span></li>
-            <li><span class="date">2025</span><span>Master's degree completed at Paris School of Economics with Honors.</span></li>
-            <li><span class="date">2025</span><span>Joined Sovereignomics as a Research Assistant.</span></li>
+<li><span class="date">October 2026</span><span>Beginning Teaching Assistant at Université de Sherbrooke.</span></li>
+
+<li><span class="date">September 2026</span><span>Beginning Tutor of Mathematics at "Success School".</span></li>
+
+            <li><span class="date"> September 2026</span><span>Beginning of the PhD in Economics at Université de Sherbrooke.</span></li>
+            <li><span class="date">January 2026</span><span>Research project on structural transformation and quality employment in Sub-Saharan Africa.</span></li>
+            <li><span class="date">Juin 2025</span><span>Master's degree completed at Paris School of Economics with Honors.</span></li>
+            <li><span class="date">September 2025</span><span>Joined "Sovereign debt, macroeconomics policy in Africa" project as a Research Assistant.</span></li>
           </ul>
         </section>
 
         <section>
           <h2>Contact</h2>
-          <p>Email: <a href="mailto:ezekieltano5@gmail.com">ezekieltano5@gmail.com</a></p>
-          <p>Université de Sherbrooke, Sherbrooke, Québec, Canada.</p>
+          <p>Email: <a href="mailto:Nguessan.Kouakou.Ezekiel.Tano@Usherbrooke.ca">Nguessan.Kouakou.Ezekiel.Tano@Usherbrooke.ca</a></p>
+          <p>2500 Boulevard de l'Université, Sherbrooke, Québec, Canada.</p>
         </section>
 
       </main>
@@ -102,7 +100,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="year"></span> Ezekiel TANO</p>
+      <p>© <span id="year"></span> Ezékiel TANO</p>
     </div>
   </footer>
 
