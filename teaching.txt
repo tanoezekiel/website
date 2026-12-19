@@ -25,30 +25,58 @@
 
   <div class="container">
     <div class="page-header">
-      <h1>Teaching</h1>
-      <p>Since 2018, I have taught university courses, led academic support sessions, prepared students for competitive entrance examinations, and provided individualized tutoring in mathematics, statistics, and economics.</p>
-    </div>
-
-    <main>
-
-      <section>
-        <h2>Teaching Philosophy</h2>
+      <h2>Teaching Philosophy</h2>
         <p>I believe that effective teaching combines theoretical rigor, intuition, quantitative reasoning, and practical applications. My objective is not only to help students understand formulas and methods, but also to develop their analytical thinking, autonomy, problem-solving abilities, and intellectual confidence.</p>
       </section>
 
 <section>
+ <style>
+    .teaching-interests-box {
+      margin-top: 10px;
+    }
+    .teaching-interests-box h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      font-weight: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1a4d8f;
+      border-bottom: 2px solid #8aa9cc;
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .teaching-interests-columns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px 32px;
+      list-style: disc;
+      padding-left: 22px;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .teaching-interests-columns li {
+      margin-bottom: 4px;
+    }
+    @media (max-width: 720px) {
+      .teaching-interests-columns {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+    }
+  </style>
 <div class="teaching-interests-box">
-    <h2>Domaine d'enseignement</h2>
+    <h2>Teaching Interests</h2>
     <ul class="teaching-interests-columns">
-      <li>Méthodes quantitatives</li>
-      <li>Calcul intégral</li>
-      <li>Calcul différentiel</li>
-      <li>Algèbre linéaire</li>
-      <li>Probabilité et Statistiques</li>
-      <li>Économétrie appliquée</li>
-      <li>Macroéconomie I, II et III</li>
-      <li>Microéconomie I, II et III</li>
-      <li>Mathématiques SN, CST et TS</li>
+      <li>Quantitatives Methods</li>
+      <li>Integrals Calculus</li>
+      <li>Differential Calculus</li>
+      <li>Linear Algebra</li>
+      <li>Statistics and Probability</li>
+      <li>Applied Econometrics</li>
+      <li>Macroeconomics I, II et III</li>
+      <li>Microeconomics I, II et III</li>
+      <li>Mathematics for secondary school and college SN, CST et TS</li>
     </ul>
   </div>
       </section>
