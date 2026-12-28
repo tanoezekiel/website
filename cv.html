@@ -14,10 +14,15 @@
       <nav class="navbar">
         <a href="index.html" class="brand">Ezekiel TANO</a>
         <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="teaching.html">Teaching</a></li>
-          <li><a href="cv.html" class="active">CV</a></li>
+          <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+          <li><a href="research.html" data-en="Research" data-fr="Recherche">Research</a></li>
+          <li><a href="teaching.html" data-en="Teaching" data-fr="Enseignement">Teaching</a></li>
+          <li><a href="resources.html" data-en="Resources" data-fr="Ressources">Resources</a></li>
+          <li><a href="cv.html" class="active" data-en="CV" data-fr="CV">CV</a></li>
+          <li class="nav-tools">
+            <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">FR</button>
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">Dark</button>
+          </li>
         </ul>
       </nav>
     </div>
@@ -25,123 +30,146 @@
 
   <div class="container">
     <div class="page-header">
-      <h1>Curriculum Vitae</h1>
+      <h1 data-en="Curriculum Vitae" data-fr="Curriculum Vitae">Curriculum Vitae</h1>
       <p><a href="documents/TANO_Ezekiel_Resume.pdf" target="_blank">Download PDF</a></p>
     </div>
 
     <main>
-
       <div class="cv-section">
-        <h2>Education</h2>
+        <h2 data-en="Education" data-fr="Formation">Education</h2>
 
-        <div class="cv-item">
-          <div class="cv-header">
-            <strong>PhD in Economics</strong>
-            <span class="cv-date">2026–Present</span>
+        <details class="accordion">
+          <summary>
+            <span>PhD in Economics — Université de Sherbrooke</span>
+            <span class="summary-date">2026–Present</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Doctoral studies in Economics. Research interests: development economics, macroeconomics, public policy, sovereign debt, climate economics, and applied econometrics.</p>
           </div>
-          <p class="cv-role">Université de Sherbrooke — Sherbrooke, Québec, Canada</p>
-        </div>
+        </details>
 
-        <div class="cv-item">
-          <div class="cv-header">
-            <strong>Master in Public Policy and Development</strong>
-            <span class="cv-date">2023–2025</span>
+        <details class="accordion">
+          <summary>
+            <span>Master in Public Policy and Development — Paris School of Economics</span>
+            <span class="summary-date">2023–2025</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Graduated with Honors. Master's thesis: Crop Diversification and Climate Change Adaptation: Evidence from Ethiopia.</p>
           </div>
-          <p class="cv-role">Paris School of Economics — Paris, France (with Honors)</p>
-        </div>
+        </details>
 
-        <div class="cv-item">
-          <div class="cv-header">
-            <strong>Engineering Degree in Statistics and Economics</strong>
-            <span class="cv-date">2016–2021</span>
+        <details class="accordion">
+          <summary>
+            <span>Engineering Degree in Statistics and Economics — ENSEA Abidjan</span>
+            <span class="summary-date">2016–2021</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Engineering training in statistics, economics, quantitative methods, and applied data analysis.</p>
           </div>
-          <p class="cv-role">ENSEA Abidjan — Abidjan, Côte d'Ivoire</p>
-        </div>
+        </details>
       </div>
 
       <div class="cv-section">
-        <h2>Research Positions</h2>
+        <h2 data-en="Research Positions" data-fr="Postes de recherche">Research Positions</h2>
 
-        <div class="cv-item">
-          <div class="cv-header">
-            <strong>Research Assistant</strong>
-            <span class="cv-date">2025–Present</span>
+        <details class="accordion">
+          <summary>
+            <span>Research Assistant — Sovereignomics</span>
+            <span class="summary-date">2025–Present</span>
+          </summary>
+          <div class="accordion-body">
+            <p>With Dr. Gomez Agou. Research on sovereign debt sustainability, post-HIPC dynamics, youth employment, structural transformation, and quantitative methods for development policy.</p>
           </div>
-          <p class="cv-role">Sovereignomics — with Dr. Gomez Agou</p>
-        </div>
+        </details>
       </div>
 
       <div class="cv-section">
-        <h2>Teaching Positions</h2>
+        <h2 data-en="Teaching Positions" data-fr="Postes d'enseignement">Teaching Positions</h2>
 
-        <div class="cv-item">
-          <div class="cv-header">
-            <strong>Teaching Assistant</strong>
-            <span class="cv-date">2024–2025</span>
+        <details class="accordion">
+          <summary>
+            <span>Teaching Assistant — Université Paris 1 Panthéon-Sorbonne</span>
+            <span class="summary-date">2024–2025</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Paris, France. Linear Algebra (Licence 2) and International Monetary Macroeconomics (Licence 3).</p>
           </div>
-          <p class="cv-role">Université Paris 1 Panthéon-Sorbonne — Paris, France</p>
-        </div>
+        </details>
 
-        <div class="cv-item">
-          <div class="cv-header">
-            <strong>Teaching Assistant</strong>
-            <span class="cv-date">2024–2025</span>
+        <details class="accordion">
+          <summary>
+            <span>Teaching Assistant — Université Paris Cité</span>
+            <span class="summary-date">2024–2025</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Paris, France. Economic Policies (Licence 2).</p>
           </div>
-          <p class="cv-role">Université Paris Cité — Paris, France</p>
-        </div>
+        </details>
 
-        <div class="cv-item">
-          <div class="cv-header">
-            <strong>Academic Support Instructor</strong>
-            <span class="cv-date">2018–2020</span>
+        <details class="accordion">
+          <summary>
+            <span>Academic Support Instructor — Université Alassane Ouattara</span>
+            <span class="summary-date">2018–2020</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Bouaké, Côte d'Ivoire. Mathematics, statistics, microeconomics, and macroeconomics (L1–L3).</p>
           </div>
-          <p class="cv-role">Université Alassane Ouattara — Bouaké, Côte d'Ivoire</p>
-        </div>
+        </details>
       </div>
 
       <div class="cv-section">
-        <h2>Skills</h2>
-        <p><strong>Econometrics and statistics:</strong> applied econometrics, panel data, impact evaluation, time series, risk modelling, mathematical statistics.</p>
-        <p><strong>Programming:</strong> R, Python, Stata, LaTeX, Git, machine learning.</p>
-        <p><strong>Languages:</strong> French (native), English (fluent).</p>
+        <h2 data-en="Skills" data-fr="Compétences">Skills</h2>
+        <details class="accordion">
+          <summary><span data-en="Econometrics and Statistics" data-fr="Économétrie et statistiques">Econometrics and Statistics</span></summary>
+          <div class="accordion-body">
+            <p>Applied econometrics, panel data, impact evaluation, time series, risk modelling, mathematical statistics.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary><span data-en="Programming and Software" data-fr="Programmation et logiciels">Programming and Software</span></summary>
+          <div class="accordion-body">
+            <p>R, Python, Stata, LaTeX, Git, machine learning.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary><span data-en="Languages" data-fr="Langues">Languages</span></summary>
+          <div class="accordion-body">
+            <p>French (native), English (fluent).</p>
+          </div>
+        </details>
       </div>
-<div class="cv-section">
-  <h2>Professional Affiliations</h2>
 
-  <div class="cv-item">
-    <div class="cv-header">
-      <strong>Association francophone pour le savoir (ACFAS)</strong>
-    </div>
-    <p class="cv-role">Member — Early-career researcher category (Relève)</p>
-  </div>
-
-  <div class="cv-item">
-    <div class="cv-header">
-      <strong>American Economic Association (AEA)</strong>
-    </div>
-    <p class="cv-role">Member — Student category</p>
-  </div>
-
-  <div class="cv-item">
-    <div class="cv-header">
-      <strong>World Economics Association (WEA)</strong>
-    </div>
-    <p class="cv-role">Member — Student category</p>
-  </div>
-
-  <div class="cv-item">
-    <div class="cv-header">
-      <strong>Young Scholars Initiative — Institute for New Economic Thinking (YSI–INET)</strong>
-    </div>
-    <p class="cv-role">Member — Student category</p>
-  </div>
-</div>
       <div class="cv-section">
-        <h2>Awards</h2>
-        <p>Faculty Scholarship, Université de Sherbrooke (2026).</p>
-        <p>Master's Degree with Honors, Paris School of Economics (2025).</p>
+        <h2 data-en="Awards and Honors" data-fr="Prix et distinctions">Awards and Honors</h2>
+        <details class="accordion">
+          <summary><span data-en="Faculty Scholarship — Université de Sherbrooke" data-fr="Bourse de la faculté — Université de Sherbrooke">Faculty Scholarship — Université de Sherbrooke</span><span class="summary-date">2026</span></summary>
+          <div class="accordion-body"><p>Funding for doctoral studies in Economics.</p></div>
+        </details>
+        <details class="accordion">
+          <summary><span data-en="Master's Degree with Honors — Paris School of Economics" data-fr="Master avec mention — École d'économie de Paris">Master's Degree with Honors — Paris School of Economics</span><span class="summary-date">2025</span></summary>
+          <div class="accordion-body"><p>Graduated with Honors from the Master in Public Policy and Development.</p></div>
+        </details>
       </div>
 
+      <div class="cv-section">
+        <h2 data-en="Professional Affiliations" data-fr="Affiliations professionnelles">Professional Affiliations</h2>
+        <details class="accordion">
+          <summary><span>Association francophone pour le savoir (ACFAS)</span></summary>
+          <div class="accordion-body"><p>Member — Early-career researcher category (Relève)</p></div>
+        </details>
+        <details class="accordion">
+          <summary><span>American Economic Association (AEA)</span></summary>
+          <div class="accordion-body"><p>Member — Student category</p></div>
+        </details>
+        <details class="accordion">
+          <summary><span>World Economics Association (WEA)</span></summary>
+          <div class="accordion-body"><p>Member — Student category</p></div>
+        </details>
+        <details class="accordion">
+          <summary><span>Young Scholars Initiative — Institute for New Economic Thinking (YSI–INET)</span></summary>
+          <div class="accordion-body"><p>Member — Student category</p></div>
+        </details>
+      </div>
     </main>
   </div>
 
@@ -151,6 +179,6 @@
     </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
 </body>
 </html>

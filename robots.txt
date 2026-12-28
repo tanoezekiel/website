@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tanoezekiel.github.io/website/sitemap.xml

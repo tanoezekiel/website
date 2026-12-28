@@ -14,120 +14,168 @@
       <nav class="navbar">
         <a href="index.html" class="brand">Ezekiel TANO</a>
         <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="teaching.html" class="active">Teaching</a></li>
-          <li><a href="cv.html">CV</a></li>
+          <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+          <li><a href="research.html" data-en="Research" data-fr="Recherche">Research</a></li>
+          <li><a href="teaching.html" class="active" data-en="Teaching" data-fr="Enseignement">Teaching</a></li>
+          <li><a href="resources.html" data-en="Resources" data-fr="Ressources">Resources</a></li>
+          <li><a href="cv.html" data-en="CV" data-fr="CV">CV</a></li>
+          <li class="nav-tools">
+            <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">FR</button>
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">Dark</button>
+          </li>
         </ul>
       </nav>
     </div>
   </header>
 
   <div class="container">
+    <div class="page-header">
+      <h1 data-en="Teaching" data-fr="Enseignement">Teaching</h1>
+      <p data-en="Since 2018, I have taught university courses, led academic support sessions, prepared students for competitive entrance examinations, and provided individualized tutoring in mathematics, statistics, and economics."
+         data-fr="Depuis 2018, j'ai enseigné des cours universitaires, animé des séances de soutien académique, préparé des étudiants aux concours d'entrée et assuré un tutorat individualisé en mathématiques, statistiques et économie.">
+        Since 2018, I have taught...
+      </p>
+    </div>
 
-    <section style="text-align: justify;">
-      <h2>Teaching Philosophy</h2>
-      <p>Since 2018, I have taught university courses, led academic support sessions, prepared students for competitive entrance examinations, and provided individualized tutoring in mathematics, statistics, and economics. My objective is not only to help students understand formulas and methods, but also to develop their analytical thinking, autonomy, problem-solving abilities, and intellectual confidence.</p>
-    </section>
-
-
+    <main>
       <section>
-        <h2>Teaching Interests</h2>
-        <ul style="columns: 3; column-gap: 32px; padding-left: 22px; margin: 0; font-size: 16px; line-height: 1.7;">
-          <li>Quantitative Methods</li>
-          <li>Integral Calculus</li>
-          <li>Differential Calculus</li>
-          <li>Linear Algebra</li>
-          <li>Statistics and Probability</li>
-          <li>Applied Econometrics</li>
-          <li>Macroeconomics I, II and III</li>
-          <li>Microeconomics I, II and III</li>
-          <li>Mathematics SN, CST and TS</li>
-        </ul>
+        <h2 data-en="Teaching Philosophy" data-fr="Philosophie de l'enseignement">Teaching Philosophy</h2>
+        <p data-en="I believe that effective teaching combines theoretical rigor, intuition, quantitative reasoning, and practical applications. My objective is not only to help students understand formulas and methods, but also to develop their analytical thinking, autonomy, problem-solving abilities, and intellectual confidence."
+           data-fr="Je crois qu'un enseignement efficace combine rigueur théorique, intuition, raisonnement quantitatif et applications pratiques. Mon objectif n'est pas seulement d'aider les étudiants à comprendre les formules et les méthodes, mais aussi de développer leur pensée analytique, leur autonomie, leur capacité de résolution de problèmes et leur confiance intellectuelle.">
+          I believe that effective teaching...
+        </p>
       </section>
 
       <section>
-        <h2>University Teaching</h2>
+        <h2 data-en="Teaching Interests" data-fr="Domaines d'enseignement">Teaching Interests</h2>
 
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Université de Sherbrooke</h3>
-            <span class="date">Autumn 2026</span>
+        <details class="accordion">
+          <summary>
+            <span data-en="Quantitative Methods, Calculus, Linear Algebra, Statistics" data-fr="Méthodes quantitatives, calcul, algèbre linéaire, statistiques">Quantitative Methods, Calculus, Linear Algebra, Statistics</span>
+          </summary>
+          <div class="accordion-body">
+            <ul>
+              <li>Quantitative Methods</li>
+              <li>Integral Calculus</li>
+              <li>Differential Calculus</li>
+              <li>Linear Algebra</li>
+              <li>Statistics and Probability</li>
+              <li>Applied Econometrics</li>
+            </ul>
           </div>
-          <p class="role">Teaching Assistant — Sherbrooke, Canada</p>
-        </div>
+        </details>
 
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Université Paris 1 Panthéon-Sorbonne</h3>
-            <span class="date">2024–2025</span>
+        <details class="accordion">
+          <summary>
+            <span data-en="Economics and Mathematics (Secondary and College)" data-fr="Économie et mathématiques (secondaire et collégial)">Economics and Mathematics (Secondary and College)</span>
+          </summary>
+          <div class="accordion-body">
+            <ul>
+              <li>Macroeconomics I, II and III</li>
+              <li>Microeconomics I, II and III</li>
+              <li>Mathematics SN, CST and TS</li>
+            </ul>
           </div>
-          <p class="role">Teaching Assistant — Paris, France</p>
-          <p class="desc">Led undergraduate tutorials in Linear Algebra (Licence 2) and International Monetary Macroeconomics (Licence 3).</p>
-        </div>
-
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Université Paris Cité</h3>
-            <span class="date">2024–2025</span>
-          </div>
-          <p class="role">Teaching Assistant — Paris, France</p>
-          <p class="desc">Conducted undergraduate tutorials in Economic Policies (Licence 2), covering fiscal policy, monetary policy, stabilization, unemployment, inflation, and policy coordination.</p>
-        </div>
-
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Université Alassane Ouattara</h3>
-            <span class="date">2018–2020</span>
-          </div>
-          <p class="role">Academic Support Instructor — Bouaké, Côte d'Ivoire</p>
-          <p class="desc">Provided reinforcement courses in mathematics, statistics, microeconomics, and macroeconomics to undergraduate students (L1–L3).</p>
-        </div>
+        </details>
       </section>
 
       <section>
-        <h2>College, Secondary Teaching, Competitive Examination Preparation</h2>
+        <h2 data-en="University Teaching" data-fr="Enseignement universitaire">University Teaching</h2>
 
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Success Scholar</h3>
-            <span class="date">Since October 2026</span>
+        <details class="accordion">
+          <summary>
+            <span>Université de Sherbrooke</span>
+            <span class="summary-date">Autumn 2026</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">Teaching Assistant — Sherbrooke, Canada</p>
           </div>
-          <p class="role">Tutor of Mathematics — Quebec, Canada</p>
-        </div>
+        </details>
 
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Excellence Prépa</h3>
-            <span class="date">2022–2023</span>
+        <details class="accordion">
+          <summary>
+            <span>Université Paris 1 Panthéon-Sorbonne</span>
+            <span class="summary-date">2024–2025</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">Teaching Assistant — Paris, France</p>
+            <p>Led undergraduate tutorials in Linear Algebra (Licence 2) and International Monetary Macroeconomics (Licence 3).</p>
           </div>
-          <p class="role">Founder, Coordinator, and Instructor</p>
-          <p class="desc">Founded an academic initiative to help students from public universities prepare for competitive entrance examinations to ENSEA, INP-HB, and IFORD. Taught mathematics and economics, organized intensive preparation sessions, mock examinations, and personalized academic support.</p>
-        </div>
+        </details>
+
+        <details class="accordion">
+          <summary>
+            <span>Université Paris Cité</span>
+            <span class="summary-date">2024–2025</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">Teaching Assistant — Paris, France</p>
+            <p>Conducted undergraduate tutorials in Economic Policies (Licence 2), covering fiscal policy, monetary policy, stabilization, unemployment, inflation, and policy coordination.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary>
+            <span>Université Alassane Ouattara</span>
+            <span class="summary-date">2018–2020</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">Academic Support Instructor — Bouaké, Côte d'Ivoire</p>
+            <p>Provided reinforcement courses in mathematics, statistics, microeconomics, and macroeconomics to undergraduate students (L1–L3).</p>
+          </div>
+        </details>
       </section>
 
       <section>
-        <h2>Tutoring</h2>
+        <h2 data-en="College, Secondary Teaching, Competitive Examination Preparation" data-fr="Enseignement secondaire/collégial et préparation aux concours">College, Secondary Teaching, Competitive Examination Preparation</h2>
 
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Private Mathematics Tutor</h3>
-            <span class="date">2025–2026</span>
+        <details class="accordion">
+          <summary>
+            <span>Success Scholar</span>
+            <span class="summary-date">Since October 2026</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">Tutor of Mathematics — Quebec, Canada</p>
           </div>
-          <p class="role">France</p>
-          <p class="desc">Individualized mathematics tutoring for university and preparatory-class students.</p>
-        </div>
+        </details>
 
-        <div class="exp-item">
-          <div class="exp-header">
-            <h3>Academic Tutoring Organizations</h3>
-            <span class="date">2024–2026</span>
+        <details class="accordion">
+          <summary>
+            <span>Excellence Prépa</span>
+            <span class="summary-date">2022–2023</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">Founder, Coordinator, and Instructor</p>
+            <p>Founded an academic initiative to help students from public universities prepare for competitive entrance examinations to ENSEA, INP-HB, and IFORD. Taught mathematics and economics, organized intensive preparation sessions, mock examinations, and personalized academic support.</p>
           </div>
-          <p class="role">Acadomia, Complétude, Anacours — France</p>
-          <p class="desc">Personalized mathematics support, adapting content and methods to each student's level and objectives.</p>
-        </div>
+        </details>
       </section>
 
+      <section>
+        <h2 data-en="Tutoring" data-fr="Tutorat">Tutoring</h2>
+
+        <details class="accordion">
+          <summary>
+            <span>Private Mathematics Tutor</span>
+            <span class="summary-date">2025–2026</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">France</p>
+            <p>Individualized mathematics tutoring for university and preparatory-class students.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary>
+            <span>Academic Tutoring Organizations</span>
+            <span class="summary-date">2024–2026</span>
+          </summary>
+          <div class="accordion-body">
+            <p class="role">Acadomia, Complétude, Anacours — France</p>
+            <p>Personalized mathematics support, adapting content and methods to each student's level and objectives.</p>
+          </div>
+        </details>
+      </section>
     </main>
   </div>
 
@@ -137,6 +185,6 @@
     </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
 </body>
 </html>
