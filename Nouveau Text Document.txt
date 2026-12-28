@@ -1,4 +1,0 @@
-cd ~/Desktop/My_Web_Site
-git add .
-git commit -m "Update: ajout d'une news"
-git push
