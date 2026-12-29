@@ -1,184 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV — Ezekiel TANO</title>
-  <meta name="description" content="Curriculum Vitae of Ezekiel TANO.">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+/* ---------- CV PDF viewer ---------- */
 
-  <header class="site-header">
-    <div class="container">
-      <nav class="navbar">
-        <a href="index.html" class="brand">Ezekiel TANO</a>
-        <ul class="nav-links">
-          <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
-          <li><a href="research.html" data-en="Research" data-fr="Recherche">Research</a></li>
-          <li><a href="teaching.html" data-en="Teaching" data-fr="Enseignement">Teaching</a></li>
-          <li><a href="resources.html" data-en="Resources" data-fr="Ressources">Resources</a></li>
-          <li><a href="cv.html" class="active" data-en="CV" data-fr="CV">CV</a></li>
-          <li class="nav-tools">
-            <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">FR</button>
-            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">Dark</button>
-          </li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+.cv-download-button {
+  display: inline-block;
+  padding: 10px 16px;
+  background: var(--link);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 16px;
+}
 
-  <div class="container">
-    <div class="page-header">
-      <h1 data-en="Curriculum Vitae" data-fr="Curriculum Vitae">Curriculum Vitae</h1>
-      <p><a href="documents/TANO_Ezekiel_Resume.pdf" target="_blank">Download PDF</a></p>
-    </div>
+.cv-download-button:hover {
+  background: var(--link-hover);
+  color: #fff;
+}
 
-    <main>
-      <div class="cv-section">
-        <h2 data-en="Education" data-fr="Formation">Education</h2>
+.cv-pdf-viewer {
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
 
-        <details class="accordion">
-          <summary>
-            <span>PhD in Economics — Université de Sherbrooke</span>
-            <span class="summary-date">2026–Present</span>
-          </summary>
-          <div class="accordion-body">
-            <p>Doctoral studies in Economics. Research interests: development economics, macroeconomics, public policy, sovereign debt, climate economics, and applied econometrics.</p>
-          </div>
-        </details>
+.cv-pdf-viewer iframe {
+  width: 100%;
+  min-height: 900px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
 
-        <details class="accordion">
-          <summary>
-            <span>Master in Public Policy and Development — Paris School of Economics</span>
-            <span class="summary-date">2023–2025</span>
-          </summary>
-          <div class="accordion-body">
-            <p>Graduated with Honors. Master's thesis: Crop Diversification and Climate Change Adaptation: Evidence from Ethiopia.</p>
-          </div>
-        </details>
-
-        <details class="accordion">
-          <summary>
-            <span>Engineering Degree in Statistics and Economics — ENSEA Abidjan</span>
-            <span class="summary-date">2016–2021</span>
-          </summary>
-          <div class="accordion-body">
-            <p>Engineering training in statistics, economics, quantitative methods, and applied data analysis.</p>
-          </div>
-        </details>
-      </div>
-
-      <div class="cv-section">
-        <h2 data-en="Research Positions" data-fr="Postes de recherche">Research Positions</h2>
-
-        <details class="accordion">
-          <summary>
-            <span>Research Assistant — Sovereignomics</span>
-            <span class="summary-date">2025–Present</span>
-          </summary>
-          <div class="accordion-body">
-            <p>With Dr. Gomez Agou. Research on sovereign debt sustainability, post-HIPC dynamics, youth employment, structural transformation, and quantitative methods for development policy.</p>
-          </div>
-        </details>
-      </div>
-
-      <div class="cv-section">
-        <h2 data-en="Teaching Positions" data-fr="Postes d'enseignement">Teaching Positions</h2>
-
-        <details class="accordion">
-          <summary>
-            <span>Teaching Assistant — Université Paris 1 Panthéon-Sorbonne</span>
-            <span class="summary-date">2024–2025</span>
-          </summary>
-          <div class="accordion-body">
-            <p>Paris, France. Linear Algebra (Licence 2) and International Monetary Macroeconomics (Licence 3).</p>
-          </div>
-        </details>
-
-        <details class="accordion">
-          <summary>
-            <span>Teaching Assistant — Université Paris Cité</span>
-            <span class="summary-date">2024–2025</span>
-          </summary>
-          <div class="accordion-body">
-            <p>Paris, France. Economic Policies (Licence 2).</p>
-          </div>
-        </details>
-
-        <details class="accordion">
-          <summary>
-            <span>Academic Support Instructor — Université Alassane Ouattara</span>
-            <span class="summary-date">2018–2020</span>
-          </summary>
-          <div class="accordion-body">
-            <p>Bouaké, Côte d'Ivoire. Mathematics, statistics, microeconomics, and macroeconomics (L1–L3).</p>
-          </div>
-        </details>
-      </div>
-
-      <div class="cv-section">
-        <h2 data-en="Skills" data-fr="Compétences">Skills</h2>
-        <details class="accordion">
-          <summary><span data-en="Econometrics and Statistics" data-fr="Économétrie et statistiques">Econometrics and Statistics</span></summary>
-          <div class="accordion-body">
-            <p>Applied econometrics, panel data, impact evaluation, time series, risk modelling, mathematical statistics.</p>
-          </div>
-        </details>
-        <details class="accordion">
-          <summary><span data-en="Programming and Software" data-fr="Programmation et logiciels">Programming and Software</span></summary>
-          <div class="accordion-body">
-            <p>R, Python, Stata, LaTeX, Git, machine learning.</p>
-          </div>
-        </details>
-        <details class="accordion">
-          <summary><span data-en="Languages" data-fr="Langues">Languages</span></summary>
-          <div class="accordion-body">
-            <p>French (native), English (fluent).</p>
-          </div>
-        </details>
-      </div>
-
-      <div class="cv-section">
-        <h2 data-en="Awards and Honors" data-fr="Prix et distinctions">Awards and Honors</h2>
-        <details class="accordion">
-          <summary><span data-en="Faculty Scholarship — Université de Sherbrooke" data-fr="Bourse de la faculté — Université de Sherbrooke">Faculty Scholarship — Université de Sherbrooke</span><span class="summary-date">2026</span></summary>
-          <div class="accordion-body"><p>Funding for doctoral studies in Economics.</p></div>
-        </details>
-        <details class="accordion">
-          <summary><span data-en="Master's Degree with Honors — Paris School of Economics" data-fr="Master avec mention — École d'économie de Paris">Master's Degree with Honors — Paris School of Economics</span><span class="summary-date">2025</span></summary>
-          <div class="accordion-body"><p>Graduated with Honors from the Master in Public Policy and Development.</p></div>
-        </details>
-      </div>
-
-      <div class="cv-section">
-        <h2 data-en="Professional Affiliations" data-fr="Affiliations professionnelles">Professional Affiliations</h2>
-        <details class="accordion">
-          <summary><span>Association francophone pour le savoir (ACFAS)</span></summary>
-          <div class="accordion-body"><p>Member — Early-career researcher category (Relève)</p></div>
-        </details>
-        <details class="accordion">
-          <summary><span>American Economic Association (AEA)</span></summary>
-          <div class="accordion-body"><p>Member — Student category</p></div>
-        </details>
-        <details class="accordion">
-          <summary><span>World Economics Association (WEA)</span></summary>
-          <div class="accordion-body"><p>Member — Student category</p></div>
-        </details>
-        <details class="accordion">
-          <summary><span>Young Scholars Initiative — Institute for New Economic Thinking (YSI–INET)</span></summary>
-          <div class="accordion-body"><p>Member — Student category</p></div>
-        </details>
-      </div>
-    </main>
-  </div>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> Ezekiel TANO</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+@media (max-width: 720px) {
+  .cv-pdf-viewer iframe {
+    height: 600px;
+  }
+}
