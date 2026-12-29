@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Resources — Ezekiel TANO</title>
-  <meta name="description" content="Course notes, slides, and teaching materials by Ezekiel TANO.">
+  <meta name="description" content="University courses, exercises, and important links by Ezekiel TANO.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -31,72 +31,263 @@
   <div class="container">
     <div class="page-header">
       <h1 data-en="Resources" data-fr="Ressources">Resources</h1>
-      <p data-en="Course notes, lecture slides, and teaching materials, freely available for students and researchers."
-         data-fr="Notes de cours, diapositives et supports pédagogiques, librement accessibles aux étudiants et aux chercheurs.">
-        Course notes, lecture slides, and teaching materials...
+      <p data-en="University courses, exercises, and important links, freely available for students and researchers."
+         data-fr="Cours universitaires, exercices et liens importants, librement accessibles aux étudiants et aux chercheurs.">
+        University courses, exercises, and important links...
       </p>
     </div>
 
     <main>
-      <section>
-        <h2 data-en="Course Notes" data-fr="Notes de cours">Course Notes</h2>
+      <div class="resources-layout">
 
-        <div class="resource-list">
-          <li>
-            <details class="accordion">
-              <summary>
-                <span data-en="Quantitative Methods — Lecture Notes" data-fr="Méthodes quantitatives — Notes de cours">Quantitative Methods — Lecture Notes</span>
-                <span class="summary-date">2026</span>
-              </summary>
-              <div class="accordion-body">
-                <p data-en="Structured notes covering mathematical tools for economics: functions, optimization, linear algebra, probability, and statistical inference."
-                   data-fr="Notes structurées couvrant les outils mathématiques pour l'économie : fonctions, optimisation, algèbre linéaire, probabilités et inférence statistique.">
-                  Structured notes covering mathematical tools...
-                </p>
-                <p><a href="documents/notes_quantitative_methods.pdf" target="_blank">Download PDF</a></p>
+        <!-- ==================================================
+             COLONNE GAUCHE : MENU
+        ================================================== -->
+        <aside class="resources-sidebar">
+
+          <!-- DÉPLIANT 1 : UNIVERSITY COURSES -->
+          <details class="resources-main-details">
+            <summary data-en="University Courses" data-fr="Cours universitaires">University Courses</summary>
+
+            <ul class="resources-menu">
+              <li>
+                <button class="course-link" data-course="macro" data-en="Macroeconomics" data-fr="Macroéconomie">Macroeconomics</button>
+              </li>
+              <li>
+                <button class="course-link" data-course="micro" data-en="Microeconomics" data-fr="Microéconomie">Microeconomics</button>
+              </li>
+              <li>
+                <button class="course-link" data-course="econometrics" data-en="Econometrics" data-fr="Économétrie">Econometrics</button>
+              </li>
+              <li>
+                <button class="course-link" data-course="mathematics" data-en="Mathematics" data-fr="Mathématiques">Mathematics</button>
+              </li>
+            </ul>
+          </details>
+
+          <!-- DÉPLIANT 2 : IMPORTANT LINKS -->
+          <details class="resources-main-details">
+            <summary data-en="Important Links" data-fr="Liens importants">Important Links</summary>
+
+            <ul class="resources-links-list">
+              <li><a href="https://www.econometricsociety.org/" target="_blank">Econometric Society</a></li>
+              <li><a href="https://www.aeaweb.org/" target="_blank">American Economic Association</a></li>
+              <li><a href="https://www.nber.org/" target="_blank">NBER</a></li>
+              <li><a href="https://scholar.google.com/" target="_blank">Google Scholar</a></li>
+            </ul>
+          </details>
+
+        </aside>
+
+        <!-- ==================================================
+             COLONNE DROITE : CONTENU
+        ================================================== -->
+        <div class="resources-content">
+
+          <!-- MESSAGE D'ACCUEIL -->
+          <div id="resources-empty" class="resources-empty">
+            <p data-en="Select a course on the left to display its content."
+               data-fr="Sélectionnez un cours à gauche pour afficher son contenu.">
+              Select a course on the left to display its content.
+            </p>
+          </div>
+
+          <!-- MACROECONOMICS -->
+          <div class="resource-course-block" data-course-panel="macro">
+            <h2 data-en="Macroeconomics" data-fr="Macroéconomie">Macroeconomics</h2>
+
+            <div class="resource-download-box">
+              <p data-en="This document is freely available on the personal website of Ezekiel TANO (tanoezekiel.github.io/website)."
+                 data-fr="Ce document est librement disponible sur le site personnel d'Ezekiel TANO (tanoezekiel.github.io/website).">
+                This document is freely available...
+              </p>
+              <p>
+                <a href="documents/macroeconomics_notes.pdf" target="_blank" download
+                   data-en="Download PDF" data-fr="Télécharger le PDF">Download PDF</a>
+              </p>
+            </div>
+
+            <details class="exercise-accordion">
+              <summary><span>Macro 1 — Recursive Macroeconomic Theory</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. John Stachurski &amp; Prof. Tom Sargent</p>
+                <p><strong>Semester:</strong> Fall 2018, NYU</p>
+                <p><strong>Materials:</strong> Posted on John Stachurski's website.</p>
               </div>
             </details>
-          </li>
 
-          <li>
-            <details class="accordion">
-              <summary>
-                <span data-en="Applied Econometrics — Slides" data-fr="Économétrie appliquée — Diapositives">Applied Econometrics — Slides</span>
-                <span class="summary-date">2025</span>
-              </summary>
-              <div class="accordion-body">
-                <p data-en="Slides on regression, causal inference, panel data, and empirical applications in development economics."
-                   data-fr="Diapositives sur la régression, l'inférence causale, les données de panel et les applications empiriques en économie du développement.">
-                  Slides on regression, causal inference...
-                </p>
-                <p><a href="documents/slides_applied_econometrics.pdf" target="_blank">Download PDF</a></p>
+            <details class="exercise-accordion">
+              <summary><span>Macro 2 — Recursive Macroeconomic Theory</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Lars Ljungqvist &amp; Prof. Tom Sargent</p>
+                <p><strong>Semester:</strong> Fall 2018, NYU</p>
+                <p><strong>Main reference:</strong> Chapters 8, 9, 11, and 12 from <em>Recursive Macroeconomics Theory</em> (2018, 4th ed.) by Ljungqvist and Sargent.</p>
               </div>
             </details>
-          </li>
 
-          <li>
-            <details class="accordion">
-              <summary>
-                <span data-en="Macroeconomics — Problem Sets" data-fr="Macroéconomie — Séries d'exercices">Macroeconomics — Problem Sets</span>
-                <span class="summary-date">2024</span>
-              </summary>
-              <div class="accordion-body">
-                <p data-en="Problem sets with solutions on growth, inflation, unemployment, and macroeconomic policy."
-                   data-fr="Séries d'exercices corrigés sur la croissance, l'inflation, le chômage et les politiques macroéconomiques.">
-                  Problem sets with solutions...
-                </p>
-                <p><a href="documents/problemsets_macroeconomics.pdf" target="_blank">Download PDF</a></p>
+            <details class="exercise-accordion">
+              <summary><span>Macro 3 — New-Keynesian Models and Monetary Economics</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Marc Gertler</p>
+                <p><strong>Semester:</strong> Spring 2019, NYU</p>
+                <p><strong>Main reference:</strong> <em>Monetary Policy, Inflation, and the Business Cycle</em> (2015, 2nd ed.) by Jordi Galí.</p>
+                <p><strong>Materials:</strong> Posted on Marc Gertler's website.</p>
               </div>
             </details>
-          </li>
+
+            <details class="exercise-accordion">
+              <summary><span>Macro 4 — Heterogeneity in Macroeconomics</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Corina Boar</p>
+                <p><strong>Semester:</strong> Spring 2019, NYU</p>
+                <p><strong>Main reference:</strong> Prof. Gianluca Violante's course on Heterogeneity in Macroeconomics (publicly available on his website).</p>
+              </div>
+            </details>
+          </div>
+
+          <!-- MICROECONOMICS -->
+          <div class="resource-course-block" data-course-panel="micro">
+            <h2 data-en="Microeconomics" data-fr="Microéconomie">Microeconomics</h2>
+
+            <div class="resource-download-box">
+              <p data-en="This document is freely available on the personal website of Ezekiel TANO (tanoezekiel.github.io/website)."
+                 data-fr="Ce document est librement disponible sur le site personnel d'Ezekiel TANO (tanoezekiel.github.io/website).">
+                This document is freely available...
+              </p>
+              <p>
+                <a href="documents/microeconomics_notes.pdf" target="_blank" download
+                   data-en="Download PDF" data-fr="Télécharger le PDF">Download PDF</a>
+              </p>
+            </div>
+
+            <details class="exercise-accordion">
+              <summary><span>Micro 1 — Game Theory</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Ariel Rubinstein</p>
+                <p><strong>Main reference:</strong> Personal notes posted on his website (accessible for free after registration).</p>
+              </div>
+            </details>
+
+            <details class="exercise-accordion">
+              <summary><span>Micro 2</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Alberto Bisin</p>
+                <p><strong>Semester:</strong> Fall 2018, NYU</p>
+                <p><strong>Materials:</strong> Lecture notes available on his personal website.</p>
+              </div>
+            </details>
+
+            <details class="exercise-accordion">
+              <summary><span>Micro 3 — Game Theory</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Ennio Stacchetti</p>
+                <p><strong>Semester:</strong> Spring 2019, NYU</p>
+                <p><strong>Main references:</strong></p>
+                <ul>
+                  <li><em>Game Theory</em> (1991) by Fudenberg and Tirole</li>
+                  <li><em>A Course in Game Theory</em> (1994, 1st ed.) by Osborne and Rubinstein (freely available on Ariel Rubinstein's website)</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="exercise-accordion">
+              <summary><span>Micro 4</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Alessandro Lizzeri</p>
+                <p><strong>Semester:</strong> Spring 2019, NYU</p>
+                <p><strong>Main references:</strong></p>
+                <ul>
+                  <li><em>Microeconomic Theory</em> (1995) by Mas-Colell, Whinston and Green</li>
+                  <li><em>Auction Theory</em> (2010, 2nd ed.) by Vijay Krishna</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- ECONOMETRICS -->
+          <div class="resource-course-block" data-course-panel="econometrics">
+            <h2 data-en="Econometrics" data-fr="Économétrie">Econometrics</h2>
+
+            <div class="resource-download-box">
+              <p data-en="This document is freely available on the personal website of Ezekiel TANO (tanoezekiel.github.io/website)."
+                 data-fr="Ce document est librement disponible sur le site personnel d'Ezekiel TANO (tanoezekiel.github.io/website).">
+                This document is freely available...
+              </p>
+              <p>
+                <a href="documents/econometrics_notes.pdf" target="_blank" download
+                   data-en="Download PDF" data-fr="Télécharger le PDF">Download PDF</a>
+              </p>
+            </div>
+
+            <details class="exercise-accordion">
+              <summary><span>Econometrics 1</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Quang Vuong</p>
+                <p><strong>Semester:</strong> Fall 2018, NYU</p>
+                <p><strong>Main reference:</strong> <em>Introduction to the Mathematical and Statistical Foundations of Econometrics</em> (2004) by Bierens.</p>
+              </div>
+            </details>
+
+            <details class="exercise-accordion">
+              <summary><span>Econometrics 2</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Konrad Menzel</p>
+                <p><strong>Semester:</strong> Fall 2018, NYU</p>
+                <p><strong>Main reference:</strong> <em>Econometrics</em> (2018) by Hansen (freely available from his own website).</p>
+              </div>
+            </details>
+
+            <details class="exercise-accordion">
+              <summary><span>Econometrics 3 — Time Series</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Timothy Cogley</p>
+                <p><strong>Semester:</strong> Spring 2019, NYU</p>
+                <p><strong>Main reference:</strong> <em>Time Series Analysis</em> (1994) by Hamilton.</p>
+              </div>
+            </details>
+
+            <details class="exercise-accordion">
+              <summary><span>Econometrics 4</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Tim Christensen</p>
+                <p><strong>Semester:</strong> Spring 2019, NYU</p>
+                <p><strong>Main references:</strong></p>
+                <ul>
+                  <li><em>Econometrics</em> (2000) by Fumio Hayashi</li>
+                  <li><em>Microeconometrics: Theory and Applications</em> (2005) by Cameron and Trivedi</li>
+                  <li><em>Econometrics</em> (2012, 5th ed.) by Wooldridge</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- MATHEMATICS -->
+          <div class="resource-course-block" data-course-panel="mathematics">
+            <h2 data-en="Mathematics" data-fr="Mathématiques">Mathematics</h2>
+
+            <div class="resource-download-box">
+              <p data-en="This document is freely available on the personal website of Ezekiel TANO (tanoezekiel.github.io/website)."
+                 data-fr="Ce document est librement disponible sur le site personnel d'Ezekiel TANO (tanoezekiel.github.io/website).">
+                This document is freely available...
+              </p>
+              <p>
+                <a href="documents/mathematics_notes.pdf" target="_blank" download
+                   data-en="Download PDF" data-fr="Télécharger le PDF">Download PDF</a>
+              </p>
+            </div>
+
+            <details class="exercise-accordion">
+              <summary><span>Real Analysis with Economic Applications</span></summary>
+              <div class="exercise-body">
+                <p><strong>Instructor:</strong> Prof. Luke Geldermans</p>
+                <p><strong>Semester:</strong> Fall 2018, NYU</p>
+                <p><strong>Main reference:</strong> <em>Real Analysis with Economic Applications</em> (2007) by Eke Ok.</p>
+              </div>
+            </details>
+          </div>
+
         </div>
-
-        <p style="margin-top: 24px; color: var(--muted); font-size: 15px;"
-           data-en="More materials will be added progressively."
-           data-fr="D'autres supports seront ajoutés progressivement.">
-          More materials will be added progressively.
-        </p>
-      </section>
+      </div>
     </main>
   </div>
 
@@ -107,5 +298,29 @@
   </footer>
 
   <script src="script.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var courseLinks = document.querySelectorAll(".course-link");
+      var courseBlocks = document.querySelectorAll(".resource-course-block");
+      var emptyMsg = document.getElementById("resources-empty");
+
+      courseLinks.forEach(function (link) {
+        link.addEventListener("click", function () {
+          var target = link.getAttribute("data-course");
+
+          courseLinks.forEach(function (l) { l.classList.remove("active"); });
+          link.classList.add("active");
+
+          if (emptyMsg) emptyMsg.style.display = "none";
+
+          courseBlocks.forEach(function (block) {
+            block.classList.toggle("active", block.getAttribute("data-course-panel") === target);
+          });
+        });
+      });
+    });
+  </script>
+
 </body>
 </html>
